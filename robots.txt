@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://joeybeyer.github.io/flatrate-rolloff-index/sitemap.xml
